@@ -1073,11 +1073,6 @@ braces@^3.0.1:
   dependencies:
     fill-range "^7.0.1"
 
-broken@^0.1.13:
-  version "0.1.13"
-  resolved "https://registry.yarnpkg.com/broken/-/broken-0.1.13.tgz#e11ed8308f76a34a5a52b9ed0273984c53d61840"
-  integrity sha1-4R7YMI92o0paUrntAnOYTFPWGEA=
-
 brotli-size@4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/brotli-size/-/brotli-size-4.0.0.tgz#a05ee3faad3c0e700a2f2da826ba6b4d76e69e5e"
@@ -1720,7 +1715,7 @@ es-md5@^2.7.2:
   resolved "https://registry.yarnpkg.com/es-md5/-/es-md5-2.7.2.tgz#c267f9422ad0dc5b92157fd41198869e75637117"
   integrity sha1-wmf5QirQ3FuSFX/UEZiGnnVjcRc=
 
-es-object-assign@4.1.4, es-object-assign@^4.1.4:
+es-object-assign@4.1.4:
   version "4.1.4"
   resolved "https://registry.yarnpkg.com/es-object-assign/-/es-object-assign-4.1.4.tgz#b7bda1793acc980c9f96305cf27283b5183f0b8b"
   integrity sha1-t72heTrMmAyfljBc8nKDtRg/C4s=
@@ -1729,14 +1724,6 @@ es-tostring@0.1.0:
   version "0.1.0"
   resolved "https://registry.yarnpkg.com/es-tostring/-/es-tostring-0.1.0.tgz#a46ae622af90c191ab13f426b82599f854597722"
   integrity sha1-pGrmIq+QwZGrE/QmuCWZ+FRZdyI=
-
-es-xhr-promise@^1.2.17:
-  version "1.2.17"
-  resolved "https://registry.yarnpkg.com/es-xhr-promise/-/es-xhr-promise-1.2.17.tgz#1dbede066c39c721c9c39cec46a33b36bcb16626"
-  integrity sha512-tO2lT05Kcp/kO1RjYvmKfoQ7fSyyn849oWDWu6hNu/sr1mGEQwEjf9J+LaoVXRr8+0ltx1eRD40J9KkE8rF+LQ==
-  dependencies:
-    broken "^0.1.13"
-    es-object-assign "^4.1.4"
 
 escape-goat@^2.0.0:
   version "2.1.1"
@@ -2176,16 +2163,6 @@ handlebars@^4.7.6:
     wordwrap "^1.0.0"
   optionalDependencies:
     uglify-js "^3.1.4"
-
-hanzo.js@^2.5.13:
-  version "2.5.13"
-  resolved "https://registry.yarnpkg.com/hanzo.js/-/hanzo.js-2.5.13.tgz#97db23a6e7f6165a1faa4e28c485574ed89e5353"
-  integrity sha512-2RhMARnd7eCBMVgCrqiATMMkYNSLlbsNeBAdimkYZ2wqs4HJ8OZuyAQEiUjUMibvPEHEZLTuS/Fq4+UMR6cWvQ==
-  dependencies:
-    broken "^0.1.13"
-    es-cookies "^2.1.18"
-    es-xhr-promise "^1.2.17"
-    request "^2.88.0"
 
 har-schema@^2.0.0:
   version "2.0.0"
@@ -4516,19 +4493,19 @@ semver-utils@^1.1.4:
   integrity sha512-EjnoLE5OGmDAVV/8YDoN5KiajNadjzIp9BAHOhYeQHt7j0UWxjmgsx4YD48wp4Ue1Qogq38F1GNUJNqF1kKKxA==
 
 "semver@2 || 3 || 4 || 5", semver@^5.4.1, semver@^5.5.0, semver@^5.7.1:
-  version "5.7.1"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-5.7.1.tgz#a954f931aeba508d307bbf069eff0c01c96116f7"
-  integrity sha512-sauaDf/PZdVgrLTNYHRtpXa1iRiKcaebiKQ1BJdpQlWH2lCvexQdX55snPFyK7QzpudqbCI0qXFfOasHdyNDGQ==
+  version "5.7.3"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-5.7.3.tgz#cfc74be3a9b2c95aa6e62aa0b2fbaa325f3ed329"
+  integrity sha512-kM18BPOqTi0+TB68703/GJRpAML5Me+IDQsR1J26YB3EFKKNEyHIVZuWDX7+WKQB3tHwDwgk24BfhdpWUbytvQ==
 
 semver@7.x, semver@^7.0.0, semver@^7.1.1, semver@^7.2.1, semver@^7.3.2:
-  version "7.3.2"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.3.2.tgz#604962b052b81ed0786aae84389ffba70ffd3938"
-  integrity sha512-OrOb32TeeambH6UrhtShmF7CRDqhL6/5XpPNp2DuRH6+9QLw/orhp72j87v8Qa1ScDkvrrBNpZcDejAirJmfXQ==
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 semver@^6.0.0, semver@^6.2.0, semver@^6.3.0:
-  version "6.3.0"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-6.3.0.tgz#ee0a64c8af5e8ceea67687b133761e1becbd1d3d"
-  integrity sha512-b39TBaTSfV6yBrapU89p5fKekE2m/NwnDocOVruQFS1/veMgdzuPcnOM34M6CwxW8jH/lxEa5rBoDeUwu5HHTw==
+  version "6.3.2"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-6.3.2.tgz#f50413fbe5a686c6379385b2e8789b61c124a3c7"
+  integrity sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==
 
 set-blocking@^2.0.0, set-blocking@~2.0.0:
   version "2.0.0"
