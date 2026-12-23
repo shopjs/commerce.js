@@ -74,7 +74,7 @@
   "dependencies": {
     "akasha": "0.1.13",
     "mobx": "5.15.4",
-    "npm-check-updates": "7.0.1"
+    "npm-check-updates": "23.1.0"
   },
   "peerDependencies": {
     "hanzo.js": "^2.5.13"
